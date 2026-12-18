@@ -23,4 +23,11 @@
          should be either LOW (1) or HIGH (3).
     -->
     <integer name="config_vibration_supported_intensity_levels">3</integer>
+
+    <!-- Whether to show Wi-Fi hotspot speed settings.
+
+         Disabled since the hotspot speed UI's security page doesn't hide
+         WPA3 options when SoftAP lacks WPA3-SAE support, while the legacy
+         hotspot security preference does. -->
+    <bool name="config_show_wifi_hotspot_speed">false</bool>
 </resources>
